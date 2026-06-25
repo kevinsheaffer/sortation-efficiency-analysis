@@ -1,0 +1,5 @@
+﻿date,shift,packages_processed,avg_sort_minutes,bottleneck_area,variance_percent
+2026-01-05,AM,1840,6.4,Inbound staging,8.2
+2026-01-05,PM,2165,5.8,Manual exception lane,5.1
+2026-01-06,AM,1765,7.1,Scanner queue,11.4
+2026-01-06,PM,2240,5.5,Outbound loading,4.4
